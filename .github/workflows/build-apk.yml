@@ -1,3 +1,7 @@
+      - name: Fix Java version
+        run: |
+          sed -i 's/JavaVersion.VERSION_1_8/JavaVersion.VERSION_17/g' source/MyScheduleWidget/app/build.gradle.kts
+          
 name: Build Android APK
 
 on:
